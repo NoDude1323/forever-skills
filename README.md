@@ -6,7 +6,7 @@ Customizable profession progress bars with gathering and lockpicking guides for 
 
 ## Download
 
-[ForeverSkills_0.1.4.zip](downloads/ForeverSkills_0.1.4.zip?raw=true)
+[Aktuelle Version und Installations-ZIP unter Releases](https://github.com/NoDude1323/forever-skills/releases)
 
 ## Funktionen
 
