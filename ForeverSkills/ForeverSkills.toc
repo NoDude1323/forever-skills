@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: Forever Skills
+## Notes: Kompakte Fortschrittsleisten fuer Berufe.
+## Author: Alvan
+## IconTexture: Interface\Icons\Trade_Herbalism
+## Version: 0.1.4
+## SavedVariablesPerCharacter: ForeverSkillsDB
+Gathering.lua
+Lockpicking.lua
+Help.lua
+ForeverSkills.lua
+
+
+
